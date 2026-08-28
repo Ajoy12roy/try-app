@@ -1,0 +1,6 @@
+{
+  "name": "BillSplit AI",
+  "description": "Split-screen bill splitting app with AI receipt parsing, natural language assignment chat, and proportional tax & tip calculator.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
